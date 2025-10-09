@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Components - Dalal</title>
+    <link rel="icon" href="images/logo edit.png" type="image/png" />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+<body>
+  <div class="div1 base">
+    <div class="heder-link">
+      <h2>
+        <a href="https://www.instagram.com/dalal.eg/" target="_blank"
+          >Instagram</a
+        >
+        <a
+          href="https://www.facebook.com/profile.php?id=61570402829477"
+          target="_blank"
+          >Facebook</a
+        >
+        <a href="https://www.tiktok.com/@dalal.eg" target="_blank">Tiktok</a>
+        <a href="sign-in.html" target="_blank">
+          <button style="padding: 10px 15px; font-size: 20px">Sign in</button>
+        </a>
+      </h2>
+    </div>
+
+    <div class="div1 logo">
+      <a href="https://www.instagram.com/dalal.eg/" target="_blank" rel="noopener">
+        <img src="images/22.jpg" height="130" alt="Dalal logo" />
+      </a>
+    </div>
+  </div>
+
+  <!-- Navigation Bar -->
+  <nav class="nav-bar">
+    <div class="nav-container">
+      <a href="index.html" class="nav-link">الرئيسية</a>
+      <a href="components.html" class="nav-link active">الكومبوننتس</a>
+      <a href="sign-in.html" class="nav-link">تسجيل الدخول</a>
+    </div>
+  </nav>
+
+  <div class="components-page">
+    <div class="container">
+      <h1 class="page-title">كومبوننتس دلال</h1>
+      <p class="page-description">مجموعة من الكومبوننتس القابلة لإعادة الاستخدام</p>
+      
+      <div class="components-grid">
+        <!-- Component 1: Button -->
+        <div class="component-card">
+          <h3>أزرار</h3>
+          <div class="component-preview">
+            <button class="btn-primary">زر أساسي</button>
+            <button class="btn-secondary">زر ثانوي</button>
+            <button class="btn-outline">زر محدد</button>
+          </div>
+          <div class="component-code">
+            <code>&lt;button class="btn-primary"&gt;زر أساسي&lt;/button&gt;</code>
+          </div>
+        </div>
+
+        <!-- Component 2: Cards -->
+        <div class="component-card">
+          <h3>بطاقات</h3>
+          <div class="component-preview">
+            <div class="card">
+              <h4>عنوان البطاقة</h4>
+              <p>محتوى البطاقة هنا</p>
+            </div>
+          </div>
+          <div class="component-code">
+            <code>&lt;div class="card"&gt;...&lt;/div&gt;</code>
+          </div>
+        </div>
+
+        <!-- Component 3: Input Fields -->
+        <div class="component-card">
+          <h3>حقول الإدخال</h3>
+          <div class="component-preview">
+            <input type="text" placeholder="اسم المستخدم" class="input-field">
+            <input type="email" placeholder="البريد الإلكتروني" class="input-field">
+          </div>
+          <div class="component-code">
+            <code>&lt;input type="text" class="input-field"&gt;</code>
+          </div>
+        </div>
+
+        <!-- Component 4: Navigation -->
+        <div class="component-card">
+          <h3>شريط التنقل</h3>
+          <div class="component-preview">
+            <nav class="mini-nav">
+              <a href="#" class="mini-nav-link">الرئيسية</a>
+              <a href="#" class="mini-nav-link active">الكومبوننتس</a>
+              <a href="#" class="mini-nav-link">حول</a>
+            </nav>
+          </div>
+          <div class="component-code">
+            <code>&lt;nav class="mini-nav"&gt;...&lt;/nav&gt;</code>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="divider-with-text">
+    <span>Made By Ziad Said</span>
+  </div>
+</body>
+</html>

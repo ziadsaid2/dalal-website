@@ -174,3 +174,251 @@ body {
 .divider-with-text2 span {
   padding: 0 10px;
 }
+
+/* Components Page Styles */
+.nav-bar {
+  background-color: #f2efe7;
+  padding: 15px 0;
+  border-bottom: 2px solid #89a8b2;
+}
+
+.nav-container {
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+}
+
+.nav-link {
+  color: #89a8b2;
+  text-decoration: none;
+  padding: 10px 20px;
+  border-radius: 25px;
+  font-weight: bold;
+  transition: all 0.3s ease;
+  font-family: "Franklin Gothic Medium", "Arial Narrow", Arial, sans-serif;
+}
+
+.nav-link:hover {
+  background-color: #89a8b2;
+  color: #f2efe7;
+}
+
+.nav-link.active {
+  background-color: #89a8b2;
+  color: #f2efe7;
+}
+
+.components-page {
+  background-color: #f2efe7;
+  min-height: 80vh;
+  padding: 40px 20px;
+}
+
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.page-title {
+  text-align: center;
+  color: #89a8b2;
+  font-size: 3rem;
+  margin-bottom: 20px;
+  font-family: "Franklin Gothic Medium", "Arial Narrow", Arial, sans-serif;
+}
+
+.page-description {
+  text-align: center;
+  color: #666;
+  font-size: 1.2rem;
+  margin-bottom: 50px;
+  font-family: "Franklin Gothic Medium", "Arial Narrow", Arial, sans-serif;
+}
+
+.components-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+  gap: 30px;
+  margin-top: 40px;
+}
+
+.component-card {
+  background-color: white;
+  border-radius: 15px;
+  padding: 25px;
+  box-shadow: 0 4px 15px rgba(137, 168, 178, 0.1);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.component-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 25px rgba(137, 168, 178, 0.2);
+}
+
+.component-card h3 {
+  color: #89a8b2;
+  margin-bottom: 20px;
+  font-size: 1.5rem;
+  font-family: "Franklin Gothic Medium", "Arial Narrow", Arial, sans-serif;
+}
+
+.component-preview {
+  background-color: #f8f9fa;
+  padding: 20px;
+  border-radius: 10px;
+  margin-bottom: 15px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  align-items: center;
+  min-height: 80px;
+}
+
+.component-code {
+  background-color: #2d3748;
+  color: #e2e8f0;
+  padding: 15px;
+  border-radius: 8px;
+  font-family: 'Courier New', monospace;
+  font-size: 0.9rem;
+  overflow-x: auto;
+}
+
+/* Button Components */
+.btn-primary {
+  background-color: #89a8b2;
+  color: white;
+  border: none;
+  padding: 12px 24px;
+  border-radius: 25px;
+  cursor: pointer;
+  font-weight: bold;
+  transition: all 0.3s ease;
+}
+
+.btn-primary:hover {
+  background-color: #6d8a94;
+  transform: translateY(-2px);
+}
+
+.btn-secondary {
+  background-color: #f2efe7;
+  color: #89a8b2;
+  border: 2px solid #89a8b2;
+  padding: 10px 22px;
+  border-radius: 25px;
+  cursor: pointer;
+  font-weight: bold;
+  transition: all 0.3s ease;
+}
+
+.btn-secondary:hover {
+  background-color: #89a8b2;
+  color: white;
+}
+
+.btn-outline {
+  background-color: transparent;
+  color: #89a8b2;
+  border: 2px solid #89a8b2;
+  padding: 10px 22px;
+  border-radius: 25px;
+  cursor: pointer;
+  font-weight: bold;
+  transition: all 0.3s ease;
+}
+
+.btn-outline:hover {
+  background-color: #89a8b2;
+  color: white;
+}
+
+/* Card Component */
+.card {
+  background-color: white;
+  border: 1px solid #e2e8f0;
+  border-radius: 10px;
+  padding: 20px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  max-width: 250px;
+}
+
+.card h4 {
+  color: #89a8b2;
+  margin: 0 0 10px 0;
+  font-family: "Franklin Gothic Medium", "Arial Narrow", Arial, sans-serif;
+}
+
+.card p {
+  color: #666;
+  margin: 0;
+  font-size: 0.9rem;
+}
+
+/* Input Field Component */
+.input-field {
+  border: 2px solid #e2e8f0;
+  border-radius: 8px;
+  padding: 12px 16px;
+  font-size: 1rem;
+  width: 200px;
+  transition: border-color 0.3s ease;
+}
+
+.input-field:focus {
+  outline: none;
+  border-color: #89a8b2;
+}
+
+/* Mini Navigation Component */
+.mini-nav {
+  display: flex;
+  gap: 10px;
+  background-color: #f8f9fa;
+  padding: 10px;
+  border-radius: 25px;
+}
+
+.mini-nav-link {
+  color: #89a8b2;
+  text-decoration: none;
+  padding: 8px 16px;
+  border-radius: 20px;
+  font-size: 0.9rem;
+  transition: all 0.3s ease;
+}
+
+.mini-nav-link:hover {
+  background-color: #89a8b2;
+  color: white;
+}
+
+.mini-nav-link.active {
+  background-color: #89a8b2;
+  color: white;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .nav-container {
+    flex-direction: column;
+    gap: 10px;
+  }
+  
+  .components-grid {
+    grid-template-columns: 1fr;
+  }
+  
+  .page-title {
+    font-size: 2rem;
+  }
+  
+  .component-preview {
+    flex-direction: column;
+    align-items: stretch;
+  }
+  
+  .input-field {
+    width: 100%;
+  }
+}
