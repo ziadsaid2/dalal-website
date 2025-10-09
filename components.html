@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Components — Dalal</title>
+    <link rel="icon" href="images/logo edit.png" type="image/png" />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+<body>
+  <div class="div1 base">
+    <div class="heder-link">
+      <h2>
+        <a href="https://www.instagram.com/dalal.eg/" target="_blank"
+          >Instagram</a
+        >
+        <a
+          href="https://www.facebook.com/profile.php?id=61570402829477"
+          target="_blank"
+          >Facebook</a
+        >
+        <a href="https://www.tiktok.com/@dalal.eg" target="_blank">Tiktok</a>
+        <a href="sign-in.html" target="_blank">
+          <button style="padding: 10px 15px; font-size: 20px">Sign in</button>
+        </a>
+      </h2>
+    </div>
+
+    <div class="div1 logo">
+      <a href="https://www.instagram.com/dalal.eg/" target="_blank" rel="noopener">
+        <img src="images/22.jpg" height="130" alt="Dalal logo" />
+      </a>
+    </div>
+  </div>
+
+  <!-- Navigation Bar -->
+  <nav class="components-nav">
+    <div class="nav-container">
+      <a href="index.html" class="nav-link">الرئيسية</a>
+      <a href="components.html" class="nav-link active">الكومبوننتس</a>
+      <a href="sign-in.html" class="nav-link">تسجيل الدخول</a>
+    </div>
+  </nav>
+
+  <div class="components-page">
+    <div class="components-header">
+      <h1>كومبوننتس دلال</h1>
+      <p>مجموعة من الكومبوننتس القابلة لإعادة الاستخدام</p>
+    </div>
+
+    <div class="components-grid">
+      <!-- Button Component -->
+      <div class="component-card">
+        <h3>أزرار</h3>
+        <div class="component-preview">
+          <button class="btn-primary">زر أساسي</button>
+          <button class="btn-secondary">زر ثانوي</button>
+          <button class="btn-outline">زر محدد</button>
+        </div>
+        <div class="component-code">
+          <code>&lt;button class="btn-primary"&gt;زر أساسي&lt;/button&gt;</code>
+        </div>
+      </div>
+
+      <!-- Card Component -->
+      <div class="component-card">
+        <h3>بطاقات</h3>
+        <div class="component-preview">
+          <div class="card">
+            <h4>عنوان البطاقة</h4>
+            <p>وصف البطاقة هنا</p>
+            <button class="btn-primary">اقرأ المزيد</button>
+          </div>
+        </div>
+        <div class="component-code">
+          <code>&lt;div class="card"&gt;...&lt;/div&gt;</code>
+        </div>
+      </div>
+
+      <!-- Input Component -->
+      <div class="component-card">
+        <h3>حقول الإدخال</h3>
+        <div class="component-preview">
+          <input type="text" placeholder="أدخل النص هنا" class="input-field">
+          <input type="email" placeholder="البريد الإلكتروني" class="input-field">
+          <textarea placeholder="رسالة" class="input-field textarea"></textarea>
+        </div>
+        <div class="component-code">
+          <code>&lt;input class="input-field" placeholder="..."&gt;</code>
+        </div>
+      </div>
+
+      <!-- Navigation Component -->
+      <div class="component-card">
+        <h3>شريط التنقل</h3>
+        <div class="component-preview">
+          <nav class="mini-nav">
+            <a href="#" class="mini-nav-link active">الرئيسية</a>
+            <a href="#" class="mini-nav-link">المنتجات</a>
+            <a href="#" class="mini-nav-link">اتصل بنا</a>
+          </nav>
+        </div>
+        <div class="component-code">
+          <code>&lt;nav class="mini-nav"&gt;...&lt;/nav&gt;</code>
+        </div>
+      </div>
+
+      <!-- Alert Component -->
+      <div class="component-card">
+        <h3>تنبيهات</h3>
+        <div class="component-preview">
+          <div class="alert alert-success">نجح العمل!</div>
+          <div class="alert alert-warning">تحذير!</div>
+          <div class="alert alert-error">خطأ!</div>
+        </div>
+        <div class="component-code">
+          <code>&lt;div class="alert alert-success"&gt;...&lt;/div&gt;</code>
+        </div>
+      </div>
+
+      <!-- Badge Component -->
+      <div class="component-card">
+        <h3>شارات</h3>
+        <div class="component-preview">
+          <span class="badge">جديد</span>
+          <span class="badge badge-success">متوفر</span>
+          <span class="badge badge-warning">محدود</span>
+          <span class="badge badge-error">نفذ</span>
+        </div>
+        <div class="component-code">
+          <code>&lt;span class="badge"&gt;جديد&lt;/span&gt;</code>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="divider-with-text">
+    <span>Made By Ziad Said</span>
+  </div>
+</body>
+</html>
