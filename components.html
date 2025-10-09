@@ -1,0 +1,294 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>المكونات والأدوات - Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        .components-container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 2rem;
+            min-height: 100vh;
+        }
+        
+        .components-header {
+            text-align: center;
+            margin-bottom: 3rem;
+        }
+        
+        .components-header h1 {
+            font-size: 2.5rem;
+            color: #333;
+            margin-bottom: 1rem;
+        }
+        
+        .components-header p {
+            font-size: 1.2rem;
+            color: #666;
+            max-width: 600px;
+            margin: 0 auto;
+        }
+        
+        .components-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2rem;
+            margin-bottom: 3rem;
+        }
+        
+        .component-card {
+            background: white;
+            border-radius: 12px;
+            padding: 2rem;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+            border: 1px solid #e0e0e0;
+        }
+        
+        .component-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 8px 25px rgba(0, 0, 0, 0.15);
+        }
+        
+        .component-card h3 {
+            color: #2c3e50;
+            margin-bottom: 1rem;
+            font-size: 1.5rem;
+        }
+        
+        .component-card p {
+            color: #666;
+            margin-bottom: 1.5rem;
+            line-height: 1.6;
+        }
+        
+        .component-demo {
+            background: #f8f9fa;
+            border-radius: 8px;
+            padding: 1.5rem;
+            margin-bottom: 1rem;
+            border: 1px solid #e9ecef;
+        }
+        
+        .demo-button {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            border: none;
+            padding: 0.75rem 1.5rem;
+            border-radius: 8px;
+            cursor: pointer;
+            font-size: 1rem;
+            transition: all 0.3s ease;
+            margin: 0.5rem;
+        }
+        
+        .demo-button:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 4px 12px rgba(102, 126, 234, 0.4);
+        }
+        
+        .demo-input {
+            width: 100%;
+            padding: 0.75rem;
+            border: 2px solid #e0e0e0;
+            border-radius: 8px;
+            font-size: 1rem;
+            margin: 0.5rem 0;
+            transition: border-color 0.3s ease;
+        }
+        
+        .demo-input:focus {
+            outline: none;
+            border-color: #667eea;
+        }
+        
+        .demo-card {
+            background: white;
+            border: 1px solid #e0e0e0;
+            border-radius: 8px;
+            padding: 1rem;
+            margin: 0.5rem 0;
+            box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+        }
+        
+        .back-to-home {
+            position: fixed;
+            top: 2rem;
+            left: 2rem;
+            background: #667eea;
+            color: white;
+            border: none;
+            padding: 0.75rem 1.5rem;
+            border-radius: 8px;
+            cursor: pointer;
+            font-size: 1rem;
+            text-decoration: none;
+            display: inline-block;
+            transition: all 0.3s ease;
+            z-index: 1000;
+        }
+        
+        .back-to-home:hover {
+            background: #5a67d8;
+            transform: translateY(-2px);
+        }
+        
+        .utility-section {
+            margin-bottom: 2rem;
+        }
+        
+        .utility-section h4 {
+            color: #2c3e50;
+            margin-bottom: 1rem;
+            font-size: 1.2rem;
+        }
+        
+        .color-palette {
+            display: flex;
+            gap: 1rem;
+            flex-wrap: wrap;
+            margin: 1rem 0;
+        }
+        
+        .color-box {
+            width: 60px;
+            height: 60px;
+            border-radius: 8px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            font-size: 0.8rem;
+            font-weight: bold;
+            text-shadow: 1px 1px 2px rgba(0,0,0,0.5);
+        }
+    </style>
+</head>
+<body>
+    <a href="index.html" class="back-to-home">← العودة للرئيسية</a>
+    
+    <div class="components-container">
+        <div class="components-header">
+            <h1>مكتبة المكونات والأدوات</h1>
+            <p>مجموعة من المكونات والأدوات المفيدة التي يمكن إعادة استخدامها في مشاريع مختلفة</p>
+        </div>
+        
+        <div class="components-grid">
+            <!-- مكون الأزرار -->
+            <div class="component-card">
+                <h3>مكون الأزرار التفاعلية</h3>
+                <p>مجموعة من الأزرار بتصاميم مختلفة وتأثيرات تفاعلية جميلة</p>
+                <div class="component-demo">
+                    <button class="demo-button">زر أساسي</button>
+                    <button class="demo-button" style="background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);">زر ثانوي</button>
+                    <button class="demo-button" style="background: linear-gradient(135deg, #4facfe 0%, #00f2fe 100%);">زر معلومات</button>
+                </div>
+            </div>
+            
+            <!-- مكون النماذج -->
+            <div class="component-card">
+                <h3>مكونات النماذج</h3>
+                <p>حقول إدخال وعناصر نماذج بتصميم حديث ومتجاوب</p>
+                <div class="component-demo">
+                    <input type="text" class="demo-input" placeholder="اسم المستخدم">
+                    <input type="email" class="demo-input" placeholder="البريد الإلكتروني">
+                    <input type="password" class="demo-input" placeholder="كلمة المرور">
+                </div>
+            </div>
+            
+            <!-- مكون البطاقات -->
+            <div class="component-card">
+                <h3>مكون البطاقات</h3>
+                <p>بطاقات لعرض المحتوى بطريقة منظمة وجذابة</p>
+                <div class="component-demo">
+                    <div class="demo-card">
+                        <h4>عنوان البطاقة</h4>
+                        <p>محتوى البطاقة يمكن أن يحتوي على نص أو صور أو أي عناصر أخرى</p>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- أدوات الألوان -->
+            <div class="component-card">
+                <h3>لوحة الألوان</h3>
+                <p>مجموعة من الألوان المتناسقة للاستخدام في التصميم</p>
+                <div class="component-demo">
+                    <div class="utility-section">
+                        <h4>الألوان الأساسية:</h4>
+                        <div class="color-palette">
+                            <div class="color-box" style="background: #667eea;">#667eea</div>
+                            <div class="color-box" style="background: #764ba2;">#764ba2</div>
+                            <div class="color-box" style="background: #f093fb;">#f093fb</div>
+                            <div class="color-box" style="background: #f5576c;">#f5576c</div>
+                            <div class="color-box" style="background: #4facfe;">#4facfe</div>
+                            <div class="color-box" style="background: #00f2fe;">#00f2fe</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- أدوات التخطيط -->
+            <div class="component-card">
+                <h3>أدوات التخطيط</h3>
+                <p>شبكات وتخطيطات جاهزة لتنظيم المحتوى</p>
+                <div class="component-demo">
+                    <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 1rem;">
+                        <div style="background: #f8f9fa; padding: 1rem; border-radius: 4px; text-align: center;">عمود 1</div>
+                        <div style="background: #f8f9fa; padding: 1rem; border-radius: 4px; text-align: center;">عمود 2</div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- أدوات التفاعل -->
+            <div class="component-card">
+                <h3>أدوات التفاعل</h3>
+                <p>عناصر تفاعلية مثل التبديل والمنزلقات</p>
+                <div class="component-demo">
+                    <div style="margin: 1rem 0;">
+                        <label style="display: flex; align-items: center; gap: 0.5rem;">
+                            <input type="checkbox" style="transform: scale(1.2);">
+                            خيار قابل للتحديد
+                        </label>
+                    </div>
+                    <div style="margin: 1rem 0;">
+                        <label style="display: block; margin-bottom: 0.5rem;">منزلق القيم:</label>
+                        <input type="range" style="width: 100%;" min="0" max="100" value="50">
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <div style="text-align: center; padding: 2rem; background: #f8f9fa; border-radius: 12px;">
+            <h3>هل تريد إضافة مكونات جديدة؟</h3>
+            <p>يمكنك إضافة مكونات وأدوات جديدة لتوسيع هذه المكتبة</p>
+            <button class="demo-button" onclick="alert('يمكنك إضافة مكونات جديدة هنا!')">إضافة مكون جديد</button>
+        </div>
+    </div>
+    
+    <script>
+        // إضافة بعض التفاعلية للمكونات
+        document.addEventListener('DOMContentLoaded', function() {
+            // تأثير على البطاقات عند التمرير
+            const cards = document.querySelectorAll('.component-card');
+            
+            const observer = new IntersectionObserver((entries) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        entry.target.style.opacity = '1';
+                        entry.target.style.transform = 'translateY(0)';
+                    }
+                });
+            });
+            
+            cards.forEach(card => {
+                card.style.opacity = '0';
+                card.style.transform = 'translateY(20px)';
+                card.style.transition = 'opacity 0.6s ease, transform 0.6s ease';
+                observer.observe(card);
+            });
+        });
+    </script>
+</body>
+</html>
